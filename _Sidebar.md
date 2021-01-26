@@ -1,4 +1,4 @@
 ## Description and history
-1. [Motivation](Motivation)
-2. [Project description](Project-description)
+1. [Project description](Project-description)
+2. [Motivation](Motivation)
 3. [History](History)
